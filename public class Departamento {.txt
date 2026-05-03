@@ -1,0 +1,41 @@
+public class Departamento {
+ 
+    private String nomeDepartamento;
+    private Funcionario[] funcionarios;
+    private int totalFuncionarios;
+ 
+    public Departamento(String nomeDepartamento) {
+        this.nomeDepartamento = nomeDepartamento;
+        this.funcionarios = new Funcionario[5];
+        this.totalFuncionarios = 0;
+    }
+ 
+    public void adicionarFuncionario(Funcionario f) {
+        if (totalFuncionarios >= 5) {
+            System.out.println("Departamento lotado. Nao e possivel adicionar mais funcionarios.");
+        } else {
+            funcionarios[totalFuncionarios] = f;
+            totalFuncionarios++;
+        }
+    }
+ 
+    public void listarFuncionarios() {
+        System.out.println("Departamento: " + nomeDepartamento);
+        System.out.println("----------------------------");
+        for (int i = 0; i < totalFuncionarios; i++) {
+            funcionarios[i].exibirDados();
+        }
+    }
+ 
+    public double calcularFolhaSalarial() {
+        double total = 0;
+        for (int i = 0; i < totalFuncionarios; i++) {
+            if (funcionarios[i].isAtivo()) {
+                total = total + funcionarios[i].getSalario();
+            }
+        }
+        return total;
+    }
+ 
+    public String getNomeDepartamento() { return nomeDepartamento; }
+}

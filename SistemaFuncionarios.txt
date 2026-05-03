@@ -1,0 +1,22 @@
+SistemaFuncionarios
+Sistema de cadastro de funcionários por departamento desenvolvido em Java.
+Tecnologia
+
+Java 17
+IDE: IntelliJ IDEA ou Eclipse
+
+Como executar
+
+Abra a pasta src no terminal
+Compile: javac Funcionario.java Departamento.java TesteSistema.java
+Execute: java TesteSistema
+
+Classes
+
+Funcionario - Representa um funcionário com nome, CPF, cargo, salário e status ativo/inativo
+Departamento - Agrupa até 5 funcionários e calcula a folha salarial
+TesteSistema - Classe principal com o método main que testa o sistema
+
+Aluno
+Nome: [Seu Nome]
+Turma: [Sua Turma]

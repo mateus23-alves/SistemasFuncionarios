@@ -1,0 +1,37 @@
+public class TesteSistema {
+ 
+    public static void main(String[] args) {
+ 
+        // Passo 1 - Criar o departamento
+        Departamento depto = new Departamento("Tecnologia da Informacao");
+ 
+        // Passo 2 - Criar os funcionarios
+        Funcionario f1 = new Funcionario("Ana Paula", "111.111.111-11", "Analista", 3000.0);
+        Funcionario f2 = new Funcionario("Carlos Lima", "222.222.222-22", "Desenvolvedor", 4000.0);
+        Funcionario f3 = new Funcionario("Mariana Costa", "333.333.333-33", "Designer", 3500.0);
+        Funcionario f4 = new Funcionario();
+ 
+        // Passo 3 - Alterar dados do funcionario default
+        f4.alterarDados("Roberto Neto", "444.444.444-44", "Suporte", 2500.0);
+ 
+        // Passo 4 - Adicionar os funcionarios ao departamento
+        depto.adicionarFuncionario(f1);
+        depto.adicionarFuncionario(f2);
+        depto.adicionarFuncionario(f3);
+        depto.adicionarFuncionario(f4);
+ 
+        // Passo 5 - Aplicar reajuste de 15% no primeiro funcionario
+        f1.aplicarReajuste(15.0);
+ 
+        // Passo 6 - Demitir o terceiro funcionario
+        f3.demitir();
+ 
+        // Passo 7 - Listar todos os funcionarios
+        depto.listarFuncionarios();
+ 
+        // Passo 8 - Exibir total da folha salarial
+        double folha = depto.calcularFolhaSalarial();
+        System.out.println("Total da folha salarial (ativos): R$ " + folha);
+    }
+}
+ 
